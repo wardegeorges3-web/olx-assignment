@@ -1,0 +1,225 @@
+/* Header Styles */
+.header {
+  background-color: var(--olx-gray-100);
+  border-bottom: 1px solid var(--olx-border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.headerTop {
+  background-color: var(--olx-white);
+  padding: var(--olx-spacing-md) var(--olx-spacing-xl);
+}
+
+.headerContainer {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: var(--olx-spacing-lg);
+}
+
+.logo {
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--olx-primary);
+  letter-spacing: -1px;
+}
+
+.locationSelector {
+  display: flex;
+  align-items: center;
+  gap: var(--olx-spacing-sm);
+  padding: var(--olx-spacing-sm) var(--olx-spacing-md);
+  border: 2px solid var(--olx-primary);
+  border-radius: var(--olx-radius-sm);
+  background: var(--olx-white);
+  font-size: var(--olx-font-size-sm);
+  font-weight: 600;
+  min-width: 160px;
+}
+
+.locationIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.searchContainer {
+  flex: 1;
+  display: flex;
+  border: 2px solid var(--olx-primary);
+  border-radius: var(--olx-radius-sm);
+  overflow: hidden;
+}
+
+.searchInput {
+  flex: 1;
+  padding: var(--olx-spacing-sm) var(--olx-spacing-md);
+  border: none;
+  font-size: var(--olx-font-size-md);
+  outline: none;
+}
+
+.searchInput::placeholder {
+  color: var(--olx-gray-300);
+}
+
+.searchButton {
+  background: var(--olx-primary);
+  color: var(--olx-white);
+  border: none;
+  padding: var(--olx-spacing-sm) var(--olx-spacing-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.searchButton svg {
+  width: 24px;
+  height: 24px;
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: var(--olx-spacing-md);
+}
+
+.langToggle {
+  font-size: var(--olx-font-size-sm);
+  font-weight: 600;
+  padding: var(--olx-spacing-sm);
+  background: none;
+  border: none;
+  color: var(--olx-primary);
+}
+
+.iconButton {
+  background: none;
+  border: none;
+  padding: var(--olx-spacing-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--olx-primary);
+}
+
+.iconButton svg {
+  width: 24px;
+  height: 24px;
+}
+
+.sellButton {
+  display: flex;
+  align-items: center;
+  gap: var(--olx-spacing-sm);
+  background: var(--olx-white);
+  border: 2px solid var(--olx-yellow-dark);
+  border-radius: 25px;
+  padding: var(--olx-spacing-sm) var(--olx-spacing-lg);
+  font-size: var(--olx-font-size-md);
+  font-weight: 700;
+  color: var(--olx-primary);
+  position: relative;
+  overflow: hidden;
+  transition: var(--olx-transition);
+}
+
+.sellButton::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, var(--olx-yellow-dark) 0%, #ffdc6b 50%, var(--olx-yellow-dark) 100%);
+  z-index: -1;
+}
+
+.sellButton:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--olx-shadow-md);
+}
+
+.sellButtonIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--olx-primary);
+  color: var(--olx-yellow-dark);
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+}
+
+/* Category Navigation */
+.categoryNav {
+  background: var(--olx-white);
+  padding: var(--olx-spacing-sm) var(--olx-spacing-xl);
+  border-top: 1px solid var(--olx-border);
+}
+
+.categoryList {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: var(--olx-spacing-lg);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.categoryList::-webkit-scrollbar {
+  display: none;
+}
+
+.categoryItem {
+  white-space: nowrap;
+  font-size: var(--olx-font-size-sm);
+  color: var(--olx-primary);
+  padding: var(--olx-spacing-sm) 0;
+  transition: var(--olx-transition);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: var(--olx-spacing-xs);
+}
+
+.categoryItem:hover {
+  color: var(--olx-accent);
+}
+
+.allCategories {
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: var(--olx-spacing-xs);
+}
+
+@media (max-width: 768px) {
+  .headerContainer {
+    flex-wrap: wrap;
+    padding: var(--olx-spacing-md);
+    gap: var(--olx-spacing-md);
+  }
+  
+  .locationSelector {
+    order: 2;
+    flex: 1;
+  }
+  
+  .searchContainer {
+    order: 3;
+    flex-basis: 100%;
+  }
+  
+  .headerActions {
+    order: 1;
+    margin-left: auto;
+  }
+  
+  .sellButton span {
+    display: none;
+  }
+}

@@ -1,0 +1,343 @@
+/* Home Page Styles */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: var(--olx-spacing-lg);
+}
+
+/* Promotional Banners */
+.bannersSection {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: var(--olx-spacing-md);
+  margin-bottom: var(--olx-spacing-xl);
+}
+
+.mainBanner {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border-radius: var(--olx-radius-lg);
+  padding: var(--olx-spacing-xl);
+  color: var(--olx-white);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 200px;
+  position: relative;
+  overflow: hidden;
+}
+
+.bannerContent {
+  z-index: 1;
+}
+
+.bannerTitle {
+  font-size: var(--olx-font-size-2xl);
+  font-weight: 800;
+  margin-bottom: var(--olx-spacing-sm);
+  line-height: 1.2;
+}
+
+.bannerTitle span {
+  color: #ff6b6b;
+}
+
+.bannerButton {
+  background: var(--olx-yellow-dark);
+  color: var(--olx-primary);
+  border: none;
+  padding: var(--olx-spacing-sm) var(--olx-spacing-lg);
+  border-radius: var(--olx-radius-sm);
+  font-weight: 700;
+  font-size: var(--olx-font-size-md);
+  margin-top: var(--olx-spacing-md);
+  transition: var(--olx-transition);
+}
+
+.bannerButton:hover {
+  transform: scale(1.05);
+}
+
+.bannerImage {
+  position: absolute;
+  right: var(--olx-spacing-xl);
+  bottom: 0;
+  height: 180px;
+  object-fit: contain;
+}
+
+.sideBanner {
+  background: linear-gradient(135deg, var(--olx-success) 0%, #1ed7c9 100%);
+  border-radius: var(--olx-radius-lg);
+  padding: var(--olx-spacing-lg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.sideBannerTitle {
+  font-size: var(--olx-font-size-lg);
+  font-weight: 700;
+  color: var(--olx-primary);
+  max-width: 180px;
+}
+
+.sideBannerBadge {
+  position: absolute;
+  right: var(--olx-spacing-md);
+  top: 50%;
+  transform: translateY(-50%);
+  background: var(--olx-yellow-dark);
+  padding: var(--olx-spacing-md);
+  border-radius: 50%;
+  font-size: 10px;
+  font-weight: 700;
+  text-align: center;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.2;
+}
+
+/* Categories Section */
+.categoriesSection {
+  margin-bottom: var(--olx-spacing-xl);
+}
+
+.sectionTitle {
+  font-size: var(--olx-font-size-xl);
+  font-weight: 700;
+  color: var(--olx-primary);
+  margin-bottom: var(--olx-spacing-lg);
+}
+
+.categoriesGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: var(--olx-spacing-md);
+}
+
+.categoryCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--olx-spacing-sm);
+  padding: var(--olx-spacing-lg);
+  background: var(--olx-white);
+  border-radius: var(--olx-radius-lg);
+  cursor: pointer;
+  transition: var(--olx-transition);
+  text-align: center;
+}
+
+.categoryCard:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--olx-shadow-lg);
+}
+
+.categoryIcon {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+}
+
+.categoryName {
+  font-size: var(--olx-font-size-sm);
+  font-weight: 500;
+  color: var(--olx-primary);
+  line-height: 1.3;
+}
+
+/* Ads Section */
+.adsSection {
+  margin-bottom: var(--olx-spacing-xl);
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--olx-spacing-lg);
+}
+
+.viewAll {
+  color: var(--olx-accent);
+  font-size: var(--olx-font-size-sm);
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: var(--olx-spacing-xs);
+}
+
+.adsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--olx-spacing-md);
+}
+
+.adCard {
+  background: var(--olx-white);
+  border-radius: var(--olx-radius-md);
+  overflow: hidden;
+  cursor: pointer;
+  transition: var(--olx-transition);
+  border: 1px solid var(--olx-border);
+}
+
+.adCard:hover {
+  box-shadow: var(--olx-shadow-lg);
+  transform: translateY(-2px);
+}
+
+.adImageContainer {
+  position: relative;
+  padding-top: 75%;
+  background: var(--olx-gray-100);
+}
+
+.adImage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.adFeatured {
+  position: absolute;
+  top: var(--olx-spacing-sm);
+  left: var(--olx-spacing-sm);
+  background: var(--olx-yellow-dark);
+  color: var(--olx-primary);
+  font-size: var(--olx-font-size-xs);
+  font-weight: 700;
+  padding: 2px var(--olx-spacing-sm);
+  border-radius: var(--olx-radius-sm);
+}
+
+.adFavorite {
+  position: absolute;
+  top: var(--olx-spacing-sm);
+  right: var(--olx-spacing-sm);
+  background: var(--olx-white);
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--olx-shadow-sm);
+  transition: var(--olx-transition);
+}
+
+.adFavorite:hover {
+  background: var(--olx-error);
+  color: var(--olx-white);
+}
+
+.adContent {
+  padding: var(--olx-spacing-md);
+}
+
+.adPrice {
+  font-size: var(--olx-font-size-lg);
+  font-weight: 700;
+  color: var(--olx-primary);
+  margin-bottom: var(--olx-spacing-xs);
+}
+
+.adTitle {
+  font-size: var(--olx-font-size-sm);
+  color: var(--olx-gray-400);
+  margin-bottom: var(--olx-spacing-sm);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.adMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--olx-font-size-xs);
+  color: var(--olx-gray-300);
+}
+
+.adLocation {
+  display: flex;
+  align-items: center;
+  gap: var(--olx-spacing-xs);
+}
+
+/* Loading State */
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid var(--olx-gray-200);
+  border-top-color: var(--olx-primary);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .categoriesGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .adsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .bannersSection {
+    grid-template-columns: 1fr;
+  }
+  
+  .categoriesGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .adsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .bannerTitle {
+    font-size: var(--olx-font-size-xl);
+  }
+}
+
+@media (max-width: 480px) {
+  .categoriesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .adsGrid {
+    grid-template-columns: 1fr;
+  }
+}

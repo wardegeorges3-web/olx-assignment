@@ -1,0 +1,78 @@
+/* OLX Lebanon Design System */
+:root {
+  /* Colors */
+  --olx-primary: #002f34;
+  --olx-secondary: #406367;
+  --olx-accent: #3a77ff;
+  --olx-yellow: #fff6e8;
+  --olx-yellow-dark: #ffce32;
+  --olx-white: #ffffff;
+  --olx-gray-50: #f8f9fa;
+  --olx-gray-100: #f2f4f5;
+  --olx-gray-200: #c8c8c8;
+  --olx-gray-300: #7f9799;
+  --olx-gray-400: #406367;
+  --olx-gray-500: #002f34;
+  --olx-success: #23e5db;
+  --olx-error: #ff4747;
+  --olx-border: #e0e0e0;
+  
+  /* Shadows */
+  --olx-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.08);
+  --olx-shadow-md: 0 2px 8px rgba(0, 0, 0, 0.12);
+  --olx-shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.16);
+  
+  /* Border Radius */
+  --olx-radius-sm: 4px;
+  --olx-radius-md: 8px;
+  --olx-radius-lg: 12px;
+  --olx-radius-xl: 16px;
+  
+  /* Spacing */
+  --olx-spacing-xs: 4px;
+  --olx-spacing-sm: 8px;
+  --olx-spacing-md: 16px;
+  --olx-spacing-lg: 24px;
+  --olx-spacing-xl: 32px;
+  --olx-spacing-2xl: 48px;
+  
+  /* Typography */
+  --olx-font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --olx-font-size-xs: 12px;
+  --olx-font-size-sm: 14px;
+  --olx-font-size-md: 16px;
+  --olx-font-size-lg: 18px;
+  --olx-font-size-xl: 24px;
+  --olx-font-size-2xl: 32px;
+  
+  /* Transitions */
+  --olx-transition: all 0.2s ease-in-out;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--olx-font-family);
+  color: var(--olx-primary);
+  background-color: var(--olx-gray-100);
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
